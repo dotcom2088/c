@@ -1,5 +1,5 @@
-DOMAIN-SUFFIX,githubusercontent.com
-DOMAIN-SUFFIX,github.com
+#DOMAIN-SUFFIX,githubusercontent.com
+#DOMAIN-SUFFIX,github.com
 
 DOMAIN-SUFFIX,kuaiqiangshou.xyz
 DOMAIN-SUFFIX,flightradar24.com

@@ -13,4 +13,5 @@ DOMAIN,edge.microsoft.com
 
 DOMAIN-SUFFIX,msftncsi.com
 DOMAIN-SUFFIX,msftconnecttest.com
-DOMAIN,mobile.events.data.microsoft.com
+
+#DOMAIN,mobile.events.data.microsoft.com
